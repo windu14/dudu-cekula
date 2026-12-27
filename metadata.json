@@ -1,0 +1,6 @@
+{
+  "name": "Orchard Rush 3D",
+  "description": "A sunlit 3D stylized arcade fruit-catching game set in a hillside orchard with procedural PBR worlds, physics-driven movement, and Mixamo FBX character support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
